@@ -1,0 +1,39 @@
+# Этот репозиторий — чистый Yii2-модуль (без хост-проекта).
+# В нём нет composer.json/vendor/runtime — игнор минимальный, на случай
+# если кто-то скопирует модуль в host-приложение и закоммитит ИЗ корня модуля.
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PHPStorm / Rider tmp
+.phpunit.result.cache
+
+# Локальные сборки / временные файлы
+*.log
+*.swp
+*~
+*.bak
+*.bak-*
+
+# Если кто-то на лету решит положить тесты SQLite-БД рядом — игнорируем
+*.sqlite
+*.sqlite3
+*.db
+
+# Composer (если когда-нибудь добавим composer.json)
+/vendor/
+composer.phar
+
+# Yii runtime (если модуль вдруг развернут со встроенным хостом)
+/runtime/
+/web/assets/
+
+# Никогда не коммитим .env
+.env
+.env.*
+!.env.example
